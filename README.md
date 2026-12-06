@@ -155,8 +155,8 @@ sequenceDiagram
 - Reconciliation of a settlement that times out halfway. In production that is
   the hard part.
 - Solana and Arc. The same two flows on those chains:
-  [solana-usdc-payments](https://github.com/PaulBurgEth/solana-usdc-payments) and
-  [arc-usdc-payments](https://github.com/PaulBurgEth/arc-usdc-payments).
+  [solana-usdc-payments](https://github.com/HelpRent/solana-usdc-payments) and
+  [arc-usdc-payments](https://github.com/HelpRent/arc-usdc-payments).
 
 ## Licence
 
